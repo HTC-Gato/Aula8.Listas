@@ -1,0 +1,43 @@
+package modelo;
+
+public class Pessoa implements Comparable<Pessoa> {
+	private String cpf;
+	private String nome;
+	private int idade;
+	
+	public Pessoa(String cpf, String nome, int idade) {
+	}
+	
+	public String getCpf() {
+		return cpf;
+	}
+	public void setCpf(String cpf) {
+		this.cpf = cpf;
+	}
+	public String getNome() {
+		return nome;
+	}
+	public void setNome(String nome) {
+		this.nome = nome;
+	}
+	public int getIdade() {
+		return idade;
+	}
+	public void setIdade(int idade) {
+		this.idade = idade;
+	}
+	@Override
+	public String toString() {
+		return "Pessoa [cpf=" + cpf + ", nome=" +nome + ",idade=" +idade; 
+	}
+	@Override
+	public int compareTo(Pessoa o) {
+		if (o == null)
+			return -1000;
+		
+		Integer valor = this.getIdade();
+		
+		return valor.compareTo(o.getIdade());
+	}
+
+}
